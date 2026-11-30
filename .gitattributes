@@ -4,3 +4,5 @@ assets/*.png binary
 *.html linguist-detectable=true
 *.css linguist-vendored=false linguist-detectable=true
 *.js linguist-vendored=false linguist-detectable=true
+styles.css linguist-language=CSS
+app.js linguist-language=JavaScript
